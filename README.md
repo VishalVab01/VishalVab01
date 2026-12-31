@@ -7,6 +7,29 @@
 
 <a href="https://github.com/vishalvab01">GitHub</a>
 
+# Hi, I'm Vishal Vaibhav
+
+I'm a backend and AI engineer. I like making systems faster, more reliable and safe to run in production.
+
+## What I've worked on
+
+- **VoiceToNotes:** contributed to the backend of an app with 100k+ users
+- **Cold-email engine at Web3Task:** optimized search with Elasticsearch, and cut peak request CPU from 14 ms to 4–6 ms
+- **Payments API at Web3Task:** added verified webhooks, validation, rate limiting and automated tests
+- **AI engineering:** RAG pipelines, vector search, LLM integration (Gemini API, Ollama) and ML models with scikit-learn
+
+## Tech
+
+- **Backend:** Node.js, Express, TypeScript, Prisma, REST APIs
+- **Data and search:** PostgreSQL, MongoDB, Redis, Elasticsearch
+- **AI/ML:** Python, scikit-learn, pandas, RAG, vector search
+- **Frontend:** React, Next.js, Tailwind CSS
+- **DevOps:** Docker, GitHub Actions, Cloudflare Workers, Vercel
+
+## Find me
+
+[Portfolio](https://vishalvaibhavportfolio.vercel.app/) · Open to backend, AI engineering and SDE roles
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=vishalvab01&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/studio-about?username=vishalvab01&mode=dark&v=2026-11-11" width="100%" alt="About Vishal Vaibhav: Frontend or full-stack engineer" />
